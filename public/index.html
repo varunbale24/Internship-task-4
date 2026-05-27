@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Blog Platform</h1>
+      <div id="user-panel"></div>
+    </header>
+
+    <main>
+      <section id="auth-section" class="card">
+        <div class="split">
+          <div>
+            <h2>Login</h2>
+            <form id="login-form">
+              <label>Email</label>
+              <input type="email" id="login-email" required />
+              <label>Password</label>
+              <input type="password" id="login-password" required />
+              <button type="submit">Login</button>
+            </form>
+          </div>
+          <div>
+            <h2>Register</h2>
+            <form id="register-form">
+              <label>Name</label>
+              <input type="text" id="register-name" required />
+              <label>Email</label>
+              <input type="email" id="register-email" required />
+              <label>Password</label>
+              <input type="password" id="register-password" required />
+              <button type="submit">Register</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="message-section"></section>
+
+      <section id="create-post-section" class="card hidden">
+        <h2>Create a new post</h2>
+        <form id="create-post-form">
+          <label>Title</label>
+          <input type="text" id="post-title" required />
+          <label>Body</label>
+          <textarea id="post-body" rows="6" required></textarea>
+          <button type="submit">Create Post</button>
+        </form>
+      </section>
+
+      <section id="posts-section" class="card">
+        <h2>Latest Posts</h2>
+        <div id="posts-list"></div>
+      </section>
+
+      <section id="post-detail-section" class="card hidden">
+        <div class="post-detail-header">
+          <h2 id="detail-title"></h2>
+          <div id="detail-actions"></div>
+        </div>
+        <div class="meta" id="detail-meta"></div>
+        <p id="detail-body"></p>
+        <hr />
+        <div id="comments-list"></div>
+        <form id="comment-form" class="comment-form hidden">
+          <label>Add a comment</label>
+          <textarea id="comment-body" rows="3" required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
